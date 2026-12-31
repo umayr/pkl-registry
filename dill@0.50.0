@@ -1,0 +1,16 @@
+{
+  "name": "dill",
+  "packageUri": "package://pkg.ushd.ca/dill@0.50.0",
+  "version": "0.50.0",
+  "packageZipUrl": "https://github.com/umayr/brine/releases/download/v0.50.0/dill@0.50.0.zip",
+  "packageZipChecksums": {
+    "sha256": "c7e0922a4178d92b618af84e56d828edea8a2bd1f2ba036988e659d9b98e6c6b"
+  },
+  "dependencies": {},
+  "sourceCode": "https://github.com/umayr/brine",
+  "license": "MIT",
+  "authors": [
+    "Umayr Shahid <umayr.shahid@gmail.com>"
+  ],
+  "description": "Official schema for the Dill orchestrator"
+}
